@@ -1,0 +1,529 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    background: #f4f6f8;
+    color: #202124;
+}
+
+#app {
+    min-height: 100vh;
+}
+
+
+/* =================================
+   AUTH / GENERAL CONTAINER
+================================= */
+
+.container {
+    width: 100%;
+    max-width: 430px;
+    min-height: 100vh;
+    margin: auto;
+    padding: 30px 22px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo {
+    font-size: 42px;
+    font-weight: 800;
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.logo-small {
+    font-size: 24px;
+    font-weight: 800;
+}
+
+.tagline {
+    text-align: center;
+    color: #70757a;
+    font-size: 16px;
+    margin-bottom: 28px;
+}
+
+h2 {
+    margin-bottom: 22px;
+}
+
+p {
+    line-height: 1.5;
+}
+
+
+/* =================================
+   INPUTS
+================================= */
+
+input {
+    width: 100%;
+    padding: 15px 16px;
+    margin-bottom: 12px;
+    border: 1px solid #d9dde1;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    background: white;
+}
+
+input:focus {
+    border-color: #222;
+}
+
+
+/* =================================
+   BUTTONS
+================================= */
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 12px;
+    background: #222;
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+button.secondary {
+    background: white;
+    color: #222;
+    border: 1px solid #ddd;
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+
+/* =================================
+   SMALL TEXT
+================================= */
+
+.small {
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+    margin-top: 14px;
+}
+
+
+/* =================================
+   VERIFICATION CODE
+================================= */
+
+.code-box {
+    background: white;
+    border: 2px dashed #222;
+    border-radius: 14px;
+    padding: 18px;
+    text-align: center;
+    margin: 18px 0;
+}
+
+.family-code {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+
+/* =================================
+   MAIN HOME
+================================= */
+
+.home {
+    width: 100%;
+    max-width: 600px;
+    min-height: 100vh;
+    margin: auto;
+    background: #fff;
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =================================
+   HOME HEADER
+================================= */
+
+.home-header {
+    height: 65px;
+    padding: 0 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid #eee;
+    background: white;
+}
+
+.header-icons {
+    display: flex;
+    gap: 4px;
+}
+
+.icon-btn {
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    margin: 0;
+    border-radius: 50%;
+    background: transparent;
+    color: #222;
+    font-size: 20px;
+}
+
+
+/* =================================
+   HOME CONTENT
+================================= */
+
+#homeContent {
+    flex: 1;
+    padding-bottom: 75px;
+}
+
+.page-title {
+    padding: 22px 18px 10px;
+}
+
+.page-title h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+
+/* =================================
+   EMPTY STATE
+================================= */
+
+.empty-state {
+    min-height: 55vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.empty-icon {
+    font-size: 55px;
+    margin-bottom: 15px;
+}
+
+.empty-state h3 {
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.empty-state p {
+    color: #777;
+    max-width: 280px;
+}
+
+
+/* =================================
+   FIND CONTACT
+================================= */
+
+.find-contact {
+    margin: 10px 18px;
+    width: calc(100% - 36px);
+    background: #f1f3f4;
+    color: #555;
+    text-align: left;
+    border-radius: 14px;
+}
+
+
+/* =================================
+   BOTTOM NAVIGATION
+================================= */
+
+.bottom-nav {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 600px;
+    height: 70px;
+    display: flex;
+    background: white;
+    border-top: 1px solid #e5e5e5;
+    z-index: 100;
+}
+
+.bottom-nav button {
+    flex: 1;
+    height: 70px;
+    padding: 7px 5px;
+    margin: 0;
+    border-radius: 0;
+    background: white;
+    color: #666;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 3px;
+    font-size: 20px;
+}
+
+.bottom-nav button span {
+    font-size: 12px;
+    font-weight: 500;
+}
+
+
+/* =================================
+   CONTACT RESULT
+================================= */
+
+.contact-result {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.large-avatar {
+    width: 90px;
+    height: 90px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: #e9ecef;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+
+/* =================================
+   CHAT SCREEN
+================================= */
+
+.chat-screen {
+    width: 100%;
+    max-width: 600px;
+    min-height: 100vh;
+    margin: auto;
+    background: #f4f5f6;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header {
+    height: 65px;
+    padding: 8px 15px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.chat-header button {
+    width: 40px;
+    padding: 5px;
+    margin: 0;
+    background: transparent;
+    color: #222;
+    font-size: 22px;
+}
+
+.chat-header div {
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-header small {
+    color: #777;
+    margin-top: 3px;
+}
+
+
+/* =================================
+   MESSAGES
+================================= */
+
+.messages {
+    flex: 1;
+    padding: 20px 15px 85px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.message {
+    max-width: 75%;
+    padding: 10px 13px;
+    border-radius: 15px;
+    font-size: 15px;
+    word-wrap: break-word;
+}
+
+.message.received {
+    align-self: flex-start;
+    background: white;
+    border: 1px solid #eee;
+}
+
+.message.sent {
+    align-self: flex-end;
+    background: #222;
+    color: white;
+}
+
+
+/* =================================
+   MESSAGE INPUT
+================================= */
+
+.message-input {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 600px;
+    padding: 10px;
+    background: white;
+    border-top: 1px solid #ddd;
+    display: flex;
+    gap: 8px;
+}
+
+.message-input input {
+    flex: 1;
+    margin: 0;
+}
+
+.message-input button {
+    width: 50px;
+    padding: 0;
+    margin: 0;
+    border-radius: 50%;
+}
+
+
+/* =================================
+   VIDEO / VOICE CALL
+================================= */
+
+.video-screen {
+    min-height: 100vh;
+    background: #111;
+    color: white;
+    display: flex;
+    flex-direction: column;
+}
+
+.video-area {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.video-avatar {
+    width: 110px;
+    height: 110px;
+    border-radius: 50%;
+    background: #333;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    margin: auto;
+}
+
+.call-controls {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    padding: 25px;
+}
+
+.control {
+    width: 55px;
+    height: 55px;
+    padding: 0;
+    margin: 0;
+    border-radius: 50%;
+    background: #333;
+}
+
+.control.end {
+    background: #d33;
+}
+
+
+/* =================================
+   BACK BUTTON
+================================= */
+
+.back {
+    background: transparent;
+    color: #222;
+    border: none;
+    padding: 5px;
+    width: auto;
+    margin: 0 0 15px 0;
+}
+
+
+/* =================================
+   PROFILE
+================================= */
+
+.profile-card {
+    text-align: center;
+}
+
+.profile-card .avatar {
+    margin: 0 auto 15px;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: #222;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+
+/* =================================
+   MOBILE
+================================= */
+
+@media (min-width: 601px) {
+
+    body {
+        background: #e9edf0;
+    }
+
+    .home,
+    .chat-screen {
+        box-shadow: 0 0 25px rgba(0, 0, 0, 0.08);
+    }
+}
